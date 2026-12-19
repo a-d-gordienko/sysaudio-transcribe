@@ -1,0 +1,7 @@
+{
+  "model": "small",
+  "device": "cuda",
+  "compute_type": "float16",
+  "silence_rms": 0.01,
+  "max_chunk_sec": 8.0
+}

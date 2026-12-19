@@ -1,0 +1,8 @@
+faster-whisper
+soundcard
+numpy
+# av 17+ убрал параметр metadata_errors, который ещё использует faster-whisper 1.2.1
+av<17
+# cuBLAS/cuDNN для GPU-пути; офлайн-работа и фолбэк на CPU от них не зависят
+nvidia-cublas-cu12
+nvidia-cudnn-cu12>=9
